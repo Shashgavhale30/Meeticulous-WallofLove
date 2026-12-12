@@ -4,7 +4,6 @@ A component-driven React + Tailwind CSS redesign of [meeticulous.com/wall-of-lov
 
 - **Live Vercel Demo:** https://meeticulous-wall-of-love.vercel.app/
 - **GitHub Repository:** https://github.com/Shashgavhale30/Meeticulous-WallofLove
-- **Companion Assignment (Category 2 — No-Show Cost Calculator):** [Live Site](https://meeticulous-no-show-calculator.vercel.app/) · [GitHub](https://github.com/Shashgavhale30/meeticulous)
 
 ---
 
