@@ -24,7 +24,7 @@ A component-driven React + Tailwind CSS redesign of [meeticulous.com/wall-of-lov
 | `VerticalTestimonialFeed` | Vertical category exploration | Active category index, touch swipe up/down, wheel boundary handoff, `ArrowUp`/`ArrowDown` keyboard nav |
 | `CategoryIndicator` | Vertical category rail / mobile strip | Active (`●`) vs inactive (`○`) states, live counts, click-to-jump |
 | `TestimonialCategorySection` | Category slide container | Active/hidden accessibility attributes, alternating glide direction |
-| `DynamicTestimonialRow` | Slow automatic horizontal carousel | Continuous CSS marquee, silent hover/focus pause, `compact` vs standard row sizing |
+| `DynamicTestimonialRow` | Hybrid auto-glide & user-swipe carousel | Continuous rAF marquee, mouse drag + touch swipe with momentum coast, silent hover/focus pause, `compact` vs standard row sizing |
 | `TestimonialCard` | Reusable story card | Optional `avatarUrl` with `initials` fallback, optional `rating` (shown only when present), `Verified Host` / `Quick Note` / `Added (Demo)` badge |
 | `AudioPlayer` | Seekable HTML Audio API player | `Ready` / `Playing` / `Paused` / `Ended` / `Error`, interactive waveform slider (`role="slider"` + arrow keys), single-active-player coordination |
 | `AudioTestimonialCard` | Audio story card + transcript | Category pill, profile, `AudioPlayer`, `Demo Audio Preview` vs `Recorded Story (Demo)` badge, transcript |

@@ -16,6 +16,7 @@ export default function VerticalTestimonialFeed({
   const stageRef = useRef(null);
   const activeIndexRef = useRef(0);
   const wheelLockUntilRef = useRef(0);
+  const activeRowActionsRef = useRef(null);
   const touchRef = useRef({
     active: false,
     startX: 0,
@@ -59,6 +60,10 @@ export default function VerticalTestimonialFeed({
     },
     [categories.length]
   );
+
+  const registerRowActions = useCallback((actions) => {
+    activeRowActionsRef.current = actions;
+  }, []);
 
   // Jump to category when a user submits a new review
   useEffect(() => {
@@ -200,6 +205,12 @@ export default function VerticalTestimonialFeed({
     } else if (event.key === 'ArrowUp') {
       event.preventDefault();
       selectCategory(activeIndex - 1);
+    } else if (event.key === 'ArrowRight') {
+      event.preventDefault();
+      activeRowActionsRef.current?.scrollNext?.();
+    } else if (event.key === 'ArrowLeft') {
+      event.preventDefault();
+      activeRowActionsRef.current?.scrollPrev?.();
     }
   };
 
@@ -292,6 +303,7 @@ export default function VerticalTestimonialFeed({
                 testimonials={groupedTestimonials[category.id] || []}
                 isActive={idx === activeIndex}
                 reverseDirection={idx % 2 === 1}
+                onRegisterActions={registerRowActions}
               />
             ))}
           </div>

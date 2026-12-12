@@ -5,6 +5,7 @@ export default function TestimonialCategorySection({
   testimonials,
   isActive,
   reverseDirection = false,
+  onRegisterActions,
 }) {
   return (
     <section
@@ -32,12 +33,13 @@ export default function TestimonialCategorySection({
         )}
       </div>
 
-      {/* Automatic Horizontal Carousel Row */}
+      {/* Hybrid Automatic + User-Swipeable Carousel Row */}
       <DynamicTestimonialRow
         category={category}
         testimonials={testimonials}
         isActiveCategory={isActive}
         reverseDirection={reverseDirection}
+        onRegisterActions={onRegisterActions}
       />
     </section>
   );
