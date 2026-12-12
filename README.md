@@ -2,6 +2,24 @@
 
 A component-driven React + Tailwind CSS redesign of [meeticulous.com/wall-of-love](https://meeticulous.com/wall-of-love), built to preserve Meeticulous's visual identity (`#960D32` maroon, `#7A0A28` deep maroon, `#FBF5F3` cream, `#FFE4EA` blush, `#2B0A14` ink, `Bricolage Grotesque` + `Poppins`) and verified customer testimonials.
 
+- **Live Vercel Demo:** https://meeticulous-wall-of-love.vercel.app/
+- **GitHub Repository:** https://github.com/Shashgavhale30/Meeticulous-WallofLove
+- **Companion Assignment (Category 2 — No-Show Cost Calculator):** [Live Site](https://meeticulous-no-show-calculator.vercel.app/) · [GitHub](https://github.com/Shashgavhale30/meeticulous)
+
+---
+
+## What This Page Does (At a Glance)
+
+The original Wall of Love stacked 16 customer stories into one flat grid without grouping, portraits, or an in-page way to leave a review. This redesign turns customer proof into an engaging, scannable showcase tailored to different booking workflows.
+
+### Main Highlights
+
+- **Grouped Story Discovery:** Organizes real customer stories into clear categories (**Hosts**, **Consultants**, **Healthcare & Business Owners**, and **Quick Wins**) with a vertical swipe/scroll feed and interactive category indicator.
+- **Smooth Auto-Glide + Manual Drag Rows:** Horizontal `DynamicTestimonialRow` carousels glide smoothly on their own, pause silently on hover/focus, and support mouse drag or touch swipe with momentum coasting.
+- **Featured Spotlight & Audio Stories:** Highlights a primary customer case study (`Ar. Pranav Kadoo`) alongside seekable `AudioTestimonialCard` previews paired with full transcripts.
+- **In-Page Written & Voice Review Modal:** Replaces the off-page review link with an accessible `ReviewSubmissionModal` supporting validated written reviews and browser-based voice recording (`MediaRecorder`) with playback preview.
+- **Brand-Faithful & Responsive:** Built with reusable components matching Meeticulous's navbar, footer marquee, typography, and tested across mobile (`375px`) and desktop (`1280px`).
+
 ---
 
 ## Design Rationale (5 Lines)
