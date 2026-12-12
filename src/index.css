@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@theme {
+  --color-maroon: #960D32;
+  --color-maroon-dark: #7A0A28;
+  --color-maroon-deep: #5C0820;
+  --color-rose: #E0506F;
+  --color-pink: #FF9FB0;
+  --color-blush: #FFE4EA;
+  --color-primary-light: #FBE3E8;
+  --color-cream: #FBF5F3;
+  --color-sunken: #F5ECEA;
+  --color-ink: #2B0A14;
+  --color-ink-secondary: #432A2E;
+  --color-muted: #6B524F;
+  --color-line: #F3E1E5;
+  --color-line-strong: #E8CED4;
+
+  --font-display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Poppins", "Helvetica Neue", Arial, sans-serif;
+}
+
+:root {
+  --mt-maroon: #960D32;
+  --mt-maroon-dark: #7A0A28;
+  --mt-rose: #E0506F;
+  --mt-pink: #FF9FB0;
+  --mt-blush: #FFE4EA;
+  --mt-cream: #FBF5F3;
+  --mt-ink: #2B0A14;
+  --mt-muted: #6B524F;
+  --mt-line: #F3E1E5;
+  --mt-line-strong: #E8CED4;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-body);
+  background-color: var(--mt-cream);
+  color: var(--mt-ink);
+  overflow-x: clip;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--mt-cream);
+  color: var(--mt-ink);
+  overflow-x: clip;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+/* Hide horizontal scrollbar cleanly while preserving touch/wheel scrolling */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Footer feature marquee */
+.ft-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: ft-marquee 44s linear infinite;
+  will-change: transform;
+}
+.ft-marquee:hover .ft-marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes ft-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+/* Slow automatic testimonial row carousel */
+.auto-carousel-track {
+  display: flex;
+  width: max-content;
+  animation: ft-marquee var(--carousel-duration, 52s) linear infinite;
+  will-change: transform;
+}
+.auto-carousel-track--reverse {
+  animation-direction: reverse;
+}
+.auto-carousel:hover .auto-carousel-track,
+.auto-carousel:focus-within .auto-carousel-track,
+.auto-carousel[data-paused="true"] .auto-carousel-track {
+  animation-play-state: paused;
+}
+
+/* Subtle modal entrance */
+@keyframes modal-pop {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-modal-pop {
+  animation: modal-pop 0.2s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .ft-marquee-track {
+    animation-duration: 140s;
+  }
+  .auto-carousel-track {
+    animation-duration: 160s;
+  }
+  .animate-modal-pop {
+    animation: none;
+  }
+}
